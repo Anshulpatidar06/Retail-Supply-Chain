@@ -134,11 +134,12 @@ Import `data/Processed/powerbi_dataset.csv` and follow `POWER_BI_GUIDE.md`.
 
 ---
 
-## 🚧 Known Limitations
+## 👨‍💻 About the Author
 
-- The dataset does not name a currency.
-- The SQL schema declares `unit_cost`, `unit_price` and `reliability_score` as integers, but the values have decimals. Change them to `DECIMAL(10,2)` before loading.
-- SQL Q6 and Q10 use `<` for stock thresholds, while the dashboard uses `<=` for reorder level, so counts can differ slightly.
+Hi, I'm **Anshul Patidar**, an aspiring Data Analyst passionate about turning data into business decisions with Python, SQL and Power BI.
+
+🔗 LinkedIn: [linkedin.com/in/anshulpatidar06](https://www.linkedin.com/in/anshulpatidar06/)
+🔗 GitHub: [github.com/Anshulpatidar06](https://github.com/Anshulpatidar06)
 
 ---
 
